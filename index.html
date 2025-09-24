@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgentByte - Turn Words Into Profits</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .pulse-money {
+            animation: pulse-glow 2s ease-in-out infinite;
+        }
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 5px #10b981; }
+            50% { box-shadow: 0 0 20px #10b981, 0 0 30px #10b981; }
+            100% { box-shadow: 0 0 5px #10b981; }
+        }
+        .hover-scale {
+            transition: transform 0.2s ease-in-out;
+        }
+        .hover-scale:hover {
+            transform: scale(1.05);
+        }
+        .fire-emoji {
+            animation: bounce 1s ease-in-out infinite;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm border-b sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold text-gray-900">AgentByte</span>
+                </div>
+                <button class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg font-semibold transition duration-300">
+                    Try It Free
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left">
+                    <h1 class="text-5xl lg:text-6xl font-bold text-white mb-6">
+                        Turn words into profits
+                    </h1>
+                    <p class="text-xl text-blue-100 mb-8 leading-relaxed">
+                        Turn plain English into AI chatbot, abandoned carts into buyers - in real time
+                    </p>
+                    <button class="bg-green-500 hover:bg-green-600 text-white text-xl px-8 py-4 rounded-lg font-bold shadow-lg hover:shadow-xl hover-scale transition duration-300 pulse-money">
+                        See It Work Now →
+                    </button>
+                    <p class="text-blue-200 mt-3 text-sm">Start chatting with our AI now</p>
+                </div>
+                
+                <!-- Live Demo Chat -->
+                <div class="bg-white rounded-2xl shadow-2xl p-6 max-w-md mx-auto lg:max-w-none">
+                    <div class="bg-gray-100 rounded-lg p-4 mb-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="bg-blue-500 w-8 h-8 rounded-full flex items-center justify-center text-white text-sm font-bold">C</div>
+                            <div class="bg-white rounded-lg p-3 shadow-sm">
+                                <p class="text-gray-800">"I need running shoes for flat feet"</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start space-x-3 mb-4">
+                        <div class="bg-green-500 w-8 h-8 rounded-full flex items-center justify-center text-white text-sm font-bold">AI</div>
+                        <div class="bg-blue-50 rounded-lg p-3 flex-1">
+                            <p class="text-gray-800 mb-2">Great! Our UltraFlex Pro has arch support for flat feet. It's <span class="font-bold text-green-600">$89</span> and pairs perfectly with our moisture-wicking socks</p>
+                            <p class="text-sm text-gray-600">(customers buy them together 73% of the time)</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-100 rounded-lg p-4 mb-4">
+                        <div class="flex items-start space-x-3">
+                            <div class="bg-blue-500 w-8 h-8 rounded-full flex items-center justify-center text-white text-sm font-bold">C</div>
+                            <div class="bg-white rounded-lg p-3 shadow-sm">
+                                <p class="text-gray-800">"Add both to cart"</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-green-100 border-2 border-green-300 rounded-lg p-3 text-center">
+                        <p class="text-lg font-bold text-green-800">💰 Cart value: <span class="line-through">$89</span> → $127</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof -->
+    <section class="bg-white py-12">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <blockquote class="text-2xl font-medium text-gray-900 mb-4">
+                "Holy shit, it actually works."
+            </blockquote>
+            <p class="text-gray-600 mb-6">- Sarah, Narvar (made $2,300 extra last week)</p>
+            <div class="bg-orange-100 inline-block px-6 py-3 rounded-full">
+                <span class="text-orange-800 font-bold text-lg"><span class="fire-emoji">🔥</span> 2,847 stores using this right now</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- One Big Benefit Section -->
+    <section class="bg-gray-50 py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">
+                    Stop losing sales to simple questions
+                </h2>
+            </div>
+            
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Problem -->
+                <div>
+                    <h3 class="text-2xl font-bold text-red-600 mb-6">The Problem</h3>
+                    <div class="bg-red-50 border border-red-200 rounded-lg p-6 space-y-4">
+                        <div class="bg-white border border-red-200 rounded-lg p-4 shadow-sm">
+                            <p class="text-gray-700">"Do you have this in blue?"</p>
+                        </div>
+                        <div class="bg-white border border-red-200 rounded-lg p-4 shadow-sm">
+                            <p class="text-gray-700">"What size should I get?"</p>
+                        </div>
+                        <div class="bg-white border border-red-200 rounded-lg p-4 shadow-sm">
+                            <p class="text-gray-700">"Is this good for beginners?"</p>
+                        </div>
+                        <div class="bg-white border border-red-200 rounded-lg p-4 shadow-sm">
+                            <p class="text-gray-700">"Do these run small?"</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Solution -->
+                <div>
+                    <h3 class="text-2xl font-bold text-green-600 mb-6">The Solution</h3>
+                    <div class="bg-green-50 border border-green-200 rounded-lg p-6 space-y-4">
+                        <div class="bg-white border border-green-200 rounded-lg p-4 shadow-sm flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mt-0.5">
+                                <span class="text-white text-xs font-bold">✓</span>
+                            </div>
+                            <p class="text-gray-700">"Yes, blue's available! It goes great with our silver accessories"</p>
+                        </div>
+                        <div class="bg-white border border-green-200 rounded-lg p-4 shadow-sm flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mt-0.5">
+                                <span class="text-white text-xs font-bold">✓</span>
+                            </div>
+                            <p class="text-gray-700">"Based on your needs, medium. Want me to reserve one?"</p>
+                        </div>
+                        <div class="bg-white border border-green-200 rounded-lg p-4 shadow-sm flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mt-0.5">
+                                <span class="text-white text-xs font-bold">✓</span>
+                            </div>
+                            <p class="text-gray-700">"Perfect for beginners! 89% start with this model"</p>
+                        </div>
+                        <div class="bg-white border border-green-200 rounded-lg p-4 shadow-sm flex items-start space-x-3">
+                            <div class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mt-0.5">
+                                <span class="text-white text-xs font-bold">✓</span>
+                            </div>
+                            <p class="text-gray-700">"They run true to size. Grab our size-perfect socks too?"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <h3 class="text-3xl font-bold text-gray-900">Result: Questions become sales</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="bg-white py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">How It Works (Ultra Simple)</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">📁</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Step 1: Upload Your Products</h3>
+                    <div class="bg-gray-100 rounded-lg p-6 mb-4">
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg py-8 px-4">
+                            <p class="text-gray-600">Drag and drop product file</p>
+                        </div>
+                    </div>
+                    <p class="font-bold text-2xl text-blue-600">2 minutes</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">🧠</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Step 2: AI Learns Everything</h3>
+                    <div class="bg-gray-100 rounded-lg p-6 mb-4">
+                        <div class="flex items-center justify-center py-8">
+                            <div class="animate-spin rounded-full h-10 w-10 border-b-2 border-green-600"></div>
+                            <span class="ml-3 text-gray-600">Processing...</span>
+                        </div>
+                    </div>
+                    <p class="font-bold text-2xl text-green-600">3 minutes</p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-purple-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">💰</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Step 3: Start Converting</h3>
+                    <div class="bg-gray-100 rounded-lg p-6 mb-4">
+                        <div class="py-8 px-4">
+                            <p class="text-green-600 font-semibold text-lg">💬 Making sales...</p>
+                        </div>
+                    </div>
+                    <p class="font-bold text-2xl text-purple-600">Right now</p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <p class="text-3xl font-bold text-gray-900">Total time: 5 minutes</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instant Credibility -->
+    <section class="bg-gray-50 py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-6">Real Results, Right Now</h2>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <div class="bg-white rounded-lg shadow-lg p-8 text-center border border-gray-200">
+                    <h3 class="font-bold text-xl text-gray-900 mb-2">Sarah's RunWild</h3>
+                    <p class="text-4xl font-bold text-green-600 mb-2">+$847</p>
+                    <p class="text-gray-600 text-lg">yesterday</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-8 text-center border border-gray-200">
+                    <h3 class="font-bold text-xl text-gray-900 mb-2">Mike's GearShop</h3>
+                    <p class="text-4xl font-bold text-green-600 mb-2">+$1,203</p>
+                    <p class="text-gray-600 text-lg">this week</p>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg p-8 text-center border border-gray-200">
+                    <h3 class="font-bold text-xl text-gray-900 mb-2">Emma's StyleCo</h3>
+                    <p class="text-4xl font-bold text-green-600 mb-2">+$2,891</p>
+                    <p class="text-gray-600 text-lg">last month</p>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-lg shadow-lg p-8 border border-gray-200">
+                <h3 class="text-2xl font-bold text-gray-900 mb-8 text-center">What They're Saying</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <blockquote class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <p class="text-gray-700 mb-4 italic text-lg">"I literally watched someone buy $340 of stuff they didn't even know they wanted"</p>
+                        <p class="font-semibold text-gray-900">- Tom, founder</p>
+                    </blockquote>
+                    <blockquote class="bg-gray-50 p-6 rounded-lg border border-gray-200">
+                        <p class="text-gray-700 mb-4 italic text-lg">"It's like having a salesperson who never sleeps and knows everything"</p>
+                        <p class="font-semibold text-gray-900">- Lisa, store owner</p>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Risk Removal -->
+    <section class="bg-white py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-gray-900 mb-6">Try It Right Now</h2>
+            <h3 class="text-2xl font-bold text-gray-700 mb-8">No signup. No credit card. No bullshit.</h3>
+            
+            <div class="bg-blue-50 rounded-2xl p-8 mb-12 border border-blue-200">
+                <div class="flex items-center justify-center space-x-6 text-2xl font-bold text-gray-700">
+                    <span class="bg-blue-100 px-4 py-2 rounded-lg">Click</span>
+                    <span class="text-blue-600 text-3xl">→</span>
+                    <span class="bg-green-100 px-4 py-2 rounded-lg">Upload</span>
+                    <span class="text-blue-600 text-3xl">→</span>
+                    <span class="bg-purple-100 px-4 py-2 rounded-lg">Watch it work</span>
+                </div>
+            </div>
+            
+            <div class="mb-12">
+                <h3 class="text-3xl font-bold text-gray-900 mb-8">When You Love It</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-green-50 rounded-lg p-8 border border-green-200">
+                        <p class="text-4xl font-bold text-green-600 mb-2">$29/month</p>
+                        <p class="text-gray-600 text-lg">for most stores</p>
+                    </div>
+                    <div class="bg-blue-50 rounded-lg p-8 border border-blue-200">
+                        <p class="text-xl font-bold text-blue-600 mb-2">Cancel anytime</p>
+                        <p class="text-gray-600 text-lg">(but you won't want to)</p>
+                    </div>
+                    <div class="bg-purple-50 rounded-lg p-8 border border-purple-200">
+                        <p class="text-xl font-bold text-purple-600 mb-2">Works with</p>
+                        <p class="text-gray-600 text-lg">Shopify, WooCommerce, whatever</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Push -->
+    <section class="gradient-bg py-20">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold text-white mb-6">Your competitors are already using AI</h2>
+            <p class="text-xl text-blue-100 mb-12">While you're reading this, they're making sales you're missing</p>
+            
+            <button class="bg-green-500 hover:bg-green-600 text-white text-2xl px-12 py-6 rounded-lg font-bold shadow-2xl hover-scale transition duration-300 pulse-money mb-6">
+                Start Making Money →
+            </button>
+            <p class="text-blue-200 text-lg mb-12">See your first AI sale in the next 10 minutes</p>
+            
+            <div class="bg-white bg-opacity-20 backdrop-blur-sm rounded-2xl p-8">
+                <p class="text-2xl font-bold text-white mb-4">2,847 stores can't be wrong</p>
+                <p class="text-xl text-blue-100">Yesterday alone: <span class="font-bold text-green-300">$47,382</span> in extra sales</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-gray-400">© 2024 AgentByte. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Add smooth scrolling for any internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Add click tracking for CTAs
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function() {
+                console.log('CTA clicked:', this.textContent.trim());
+                // Analytics/conversion tracking would go here
+            });
+        });
+
+        // Add intersection observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+            observer.observe(section);
+        });
+
+        // Reset first section to visible
+        document.querySelector('section').style.opacity = '1';
+        document.querySelector('section').style.transform = 'translateY(0)';
+    </script>
+</body>
+</html>
